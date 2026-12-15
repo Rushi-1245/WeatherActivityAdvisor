@@ -1,0 +1,30 @@
+
+# macOS
+.DS_Store
+
+# Xcode user-specific data
+**/xcuserdata/
+**/*.xcuserstate
+**/xcschememanagement.plist
+
+# Xcode build artifacts
+**/DerivedData/
+build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.hmap
+*.profdata
+
+# Swift Package Manager
+.build/
+Packages/
+
+# Temporary files
+*.tmp
+*.swp
+*.orig
+
+# Coverage reports
+coverage/
+slather-report/
