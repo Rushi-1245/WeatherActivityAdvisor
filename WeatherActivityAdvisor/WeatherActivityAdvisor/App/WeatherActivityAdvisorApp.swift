@@ -2,7 +2,7 @@
 //  WeatherActivityAdvisorApp.swift
 //  WeatherActivityAdvisor
 //
-//  Created by Siddhatech on 15/12/26.
+//  Created by Rushi on 15/12/26.
 //
 
 import SwiftUI
